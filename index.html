@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#080b12"><meta name="description" content="TELESHOP — zamonaviy smartfonlar do‘koni.">
+  <meta property="og:title" content="TELESHOP — Premium smartphones"><meta property="og:description" content="Sevimli smartfoningizni toping.">
+  <title>TELESHOP — Premium Smartphones</title><link rel="manifest" href="/public/manifest.json"><link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-mark">T</span> TELESHOP</a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+  <nav id="mainNav"><a href="#home" data-i18n="home">Bosh sahifa</a><a href="#products" data-i18n="products">Mahsulotlar</a><a href="#finder" data-i18n="finder">Telefon tanlash</a><a href="#about" data-i18n="about">Biz haqimizda</a></nav>
+  <div class="nav-actions">
+    <select id="language" aria-label="Language"><option value="uz">UZ</option><option value="en">EN</option><option value="ru">RU</option></select>
+    <button class="icon-btn" id="themeToggle" aria-label="Toggle theme">◐</button>
+    <button class="icon-btn" id="favoritesBtn" aria-label="Favorites">♡ <span id="favCount">0</span></button>
+    <button class="icon-btn cart-pill" id="cartBtn" aria-label="Cart">Savatcha <b id="cartCount">0</b></button>
+  </div>
+</header>
+<main>
+  <section class="hero" id="home">
+    <div class="hero-copy"><span class="eyebrow">NEXT GENERATION • TELESHOP</span><h1>Texnologiya bilan<br><em>oldinda bo‘ling.</em></h1><p>Eng so‘nggi smartfonlar, ishonchli tanlov va qulay xarid — barchasi bir joyda.</p><a class="primary-btn" href="#products">Katalogni ko‘rish <span>↗</span></a><div class="hero-meta"><span>✦ Original mahsulotlar</span><span>◈ Qulay xarid</span><span>⌁ Kafolat</span></div></div>
+    <div class="hero-visual"><div class="orb orb-one"></div><div class="orb orb-two"></div><div class="phone-mock"><div class="phone-screen"><div class="screen-island"></div><div class="screen-glow"></div><div class="screen-time">9:41</div><div class="screen-label">PRO<br>MAX</div></div></div><div class="float-tag">PREMIUM<br><b>COLLECTION</b></div></div>
+  </section>
+  <section class="trust-strip"><div><b>16+</b><span>Yetakchi brendlar</span></div><div><b>100%</b><span>Shaffof narxlar</span></div><div><b>24/7</b><span>Onlayn katalog</span></div></section>
+  <section class="section" id="products">
+    <div class="section-heading"><div><span class="eyebrow">OUR COLLECTION</span><h2>Smartfonlar katalogi</h2><p>O‘zingizga mos qurilmani toping.</p></div><div class="catalog-tools"><input id="searchInput" type="search" placeholder="Model yoki brend qidirish…"><select id="sortSelect"><option value="featured">Tavsiya etilgan</option><option value="low">Arzonidan</option><option value="high">Qimmatidan</option><option value="rating">Reyting</option></select></div></div>
+    <div class="filter-row"><div id="brandFilters" class="chips"></div><span id="resultCount" class="muted"></span></div>
+    <div id="productGrid" class="product-grid" aria-live="polite"></div>
+    <div class="center"><button class="secondary-btn" id="loadMore">Ko‘proq ko‘rsatish</button></div>
+  </section>
+  <section class="finder-section" id="finder"><div><span class="eyebrow">SMARTPHONE FINDER</span><h2>Sizga mos telefonni<br>birga topamiz.</h2><p>Budjetingizni belgilang va tavsiyalarni ko‘ring.</p></div><div class="finder-card"><label for="budget">Budjet (UZS)</label><input id="budget" type="range" min="1000000" max="25000000" step="500000" value="12000000"><div class="budget-line"><b id="budgetValue">12 000 000 so‘m</b><button class="primary-btn" id="findPhones">Tavsiya olish ↗</button></div><div id="recommendations" class="recommendations">Budjetingizga mos telefonlar shu yerda ko‘rinadi.</div></div></section>
+  <section class="about-section" id="about"><span class="eyebrow">WHY TELESHOP</span><h2>Yaxshi texnologiya.<br><em>Yaxshi tajriba.</em></h2><p>TELESHOP — smartfonlarni qulay taqqoslash va tanlashga yordam beruvchi zamonaviy do‘kon platformasi.</p></section>
+</main>
+<footer><a class="brand" href="#"><span class="brand-mark">T</span> TELESHOP</a><span>© <span id="year"></span> TELESHOP. Barcha huquqlar himoyalangan.</span><a href="mailto:hello@teleshop.uz">hello@teleshop.uz</a></footer>
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="cartDrawer"><div class="drawer-head"><h3>Savatcha</h3><button class="close-btn" data-close>×</button></div><div id="cartItems"></div><div class="drawer-foot"><div class="total-line"><span>Jami</span><b id="cartTotal">0 so‘m</b></div><button class="primary-btn full" id="checkoutBtn">Buyurtma berish</button><button class="text-btn" id="clearCart">Savatchani tozalash</button></div></aside>
+<aside class="drawer" id="favDrawer"><div class="drawer-head"><h3>Sevimlilar</h3><button class="close-btn" data-close>×</button></div><div id="favoriteItems"></div></aside>
+<div class="modal" id="productModal"><button class="close-btn modal-close" data-close>×</button><div id="modalContent"></div></div>
+<div class="toast-region" id="toasts" aria-live="polite"></div>
+<script src="/data/products.js"></script><script src="/js/app.js"></script>
+</body></html>
